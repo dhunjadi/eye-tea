@@ -49,20 +49,22 @@ export default function Home() {
 
         {/* Way of Work */}
         <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
-          <div className="mb-16 text-center">
-            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 ">
-              Our Way of Work
-            </h2>
-            <p className="text-muted-foreground max-w-2xl">
-              A proven methodology that ensures quality, transparency, and
-              success at every stage of your project
-            </p>
-          </div>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16 text-center flex flex-col items-center">
+              <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 ">
+                Our Way of Work
+              </h2>
+              <p className="text-muted-foreground max-w-2xl text-center">
+                A proven methodology that ensures quality, transparency, and
+                success at every stage of your project
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {wayOfWorkCards.map((item) => (
-              <WayOfWorkCard key={item.title} {...item} />
-            ))}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {wayOfWorkCards.map((item) => (
+                <WayOfWorkCard key={item.title} {...item} />
+              ))}
+            </div>
           </div>
         </section>
       </main>
