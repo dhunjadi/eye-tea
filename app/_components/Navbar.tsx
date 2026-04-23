@@ -5,6 +5,7 @@ import React, { useState } from "react";
 import { usePathname } from "next/navigation";
 import Logo from "../../public/logo.png";
 import Image from "next/image";
+import { TextAlignJustify, X } from "lucide-react";
 
 const Navbar = () => {
   const pathname = usePathname();
@@ -56,23 +57,7 @@ const Navbar = () => {
                 className="p-2 rounded-lg bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors"
                 aria-label="Open menu"
               >
-                {!isOpen ? (
-                  <svg
-                    className="w-5 h-5"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M4 6h16M4 12h16M4 18h16"
-                    />
-                  </svg>
-                ) : (
-                  "\u00D7"
-                )}
+                {!isOpen ? <TextAlignJustify /> : <X />}
               </button>
             </div>
           </div>
