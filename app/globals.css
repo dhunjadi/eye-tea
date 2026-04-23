@@ -6,6 +6,8 @@
   --primary: #1a3d4d;
   --secondary: #2d6049;
   --accent: #d4a373;
+  --muted: #f0f4f3;
+  --muted-foreground: #5a7269;
 }
 
 @theme inline {
@@ -14,6 +16,8 @@
   --color-primary: var(--primary);
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

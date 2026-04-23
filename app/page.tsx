@@ -1,10 +1,39 @@
+import { Lightbulb, Code2, CheckCircle2, Rocket } from "lucide-react";
 import Coffee from "./_components/Coffee";
 import Eye from "./_components/Eye";
+import WayOfWorkCard from "./_components/WayOfWorkCard";
 
 export default function Home() {
+  const wayOfWorkCards = [
+    {
+      icon: <Lightbulb className="w-8 h-8" />,
+      title: "Discovery",
+      description:
+        "We listen to your needs and analyze your business requirements to create a comprehensive project roadmap.",
+    },
+    {
+      icon: <Code2 className="w-8 h-8" />,
+      title: "Development",
+      description:
+        "Our expert team builds your solution using cutting-edge technologies and industry best practices.",
+    },
+    {
+      icon: <CheckCircle2 className="w-8 h-8" />,
+      title: "Testing",
+      description:
+        "Rigorous quality assurance ensures your product is bug-free and performs optimally.",
+    },
+    {
+      icon: <Rocket className="w-8 h-8" />,
+      title: "Deployment",
+      description:
+        "We launch your product and provide ongoing support to ensure its success.",
+    },
+  ];
   return (
-    <div className="flex flex-col flex-1  font-sans ">
-      <main className="flex flex-1 w-full flex-col     ">
+    <div className="flex flex-col flex-1 font-sans">
+      <main className="flex flex-1 w-full flex-col">
+        {/* Hero */}
         <section className="relative h-[50vh] bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
           <Eye />
           <h1 className="text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
@@ -16,6 +45,25 @@ export default function Home() {
             We blend clarity and creativity to brew exceptional IT solutions for
             your business
           </p>
+        </section>
+
+        {/* Way of Work */}
+        <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
+          <div className="mb-16 text-center">
+            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 ">
+              Our Way of Work
+            </h2>
+            <p className="text-muted-foreground max-w-2xl">
+              A proven methodology that ensures quality, transparency, and
+              success at every stage of your project
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {wayOfWorkCards.map((item) => (
+              <WayOfWorkCard key={item.title} {...item} />
+            ))}
+          </div>
         </section>
       </main>
     </div>
