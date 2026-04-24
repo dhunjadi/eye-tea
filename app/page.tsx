@@ -1,4 +1,13 @@
-import { Lightbulb, Code2, CheckCircle2, Rocket, Building } from "lucide-react";
+import {
+  Lightbulb,
+  Code2,
+  CheckCircle2,
+  Rocket,
+  Building,
+  Mail,
+  Phone,
+  MapPin,
+} from "lucide-react";
 import Coffee from "./_components/Coffee";
 import Eye from "./_components/Eye";
 import WayOfWorkCard from "./_components/WayOfWorkCard";
@@ -49,6 +58,16 @@ export default function Home() {
     },
   ];
 
+  const contactInfo = [
+    { icon: <Mail />, label: "E-mail", content: "info@eyetea.hr" },
+    { icon: <Phone />, label: "Phone", content: "+385 1 2345-678" },
+    {
+      icon: <MapPin />,
+      label: "Location",
+      content: "Trg bana Josipa Jelačića 123, 10000 Zagreb",
+    },
+  ];
+
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
@@ -87,6 +106,7 @@ export default function Home() {
           </div>
         </section>
 
+        {/* References */}
         <section className="bg-muted py-20 flex flex-col justify-center items-center text-primary px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">
@@ -111,6 +131,7 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Reviews */}
         <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">
@@ -138,6 +159,33 @@ export default function Home() {
                     <p className="text-sm text-muted-foreground">
                       {review.position}
                     </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section className="bg-linear-to-br from-primary  to-secondary py-20 flex flex-col justify-center items-center text-white px-8">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16 text-center flex flex-col items-center">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4 ">
+                Get in touch
+              </h2>
+
+              <p className=" max-w-2xl text-center">
+                Ready to start your next project? We&apos;d love to hear from
+                you
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {contactInfo.map((item) => (
+                <div key={item.label} className="flex items-start space-x-4">
+                  <div className="bg-white/20 p-3 rounded-lg">{item.icon}</div>
+                  <div className="flex flex-col">
+                    <strong>{item.label}</strong> <span>{item.content}</span>
                   </div>
                 </div>
               ))}
