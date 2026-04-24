@@ -31,6 +31,24 @@ export default function Home() {
     },
   ];
 
+  const reviews = [
+    {
+      name: "Sarah Johnson",
+      position: "CTO, Company 1",
+      text: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua nunc.",
+    },
+    {
+      name: "Michael Chen",
+      position: "CEO, Company 2",
+      text: "Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    },
+    {
+      name: "Emily Rodriguez",
+      position: "Product Manager, Company 3",
+      text: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident!",
+    },
+  ];
+
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
@@ -86,9 +104,41 @@ export default function Home() {
                   <span className="text-4xl mb-2">
                     <Building />
                   </span>
-                  <span className="text-sm font-semibold text-foreground">
-                    Company {i + 1}
-                  </span>
+                  <span className="text-sm font-semibold">Company {i + 1}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16 text-center flex flex-col items-center">
+              <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 ">
+                What Our Clients Say
+              </h2>
+
+              <p className="text-muted-foreground max-w-2xl text-center">
+                Don&apos;t just take our word for it - hear from the businesses
+                we&apos;ve helped transform
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {reviews.map((review, i) => (
+                <div
+                  key={i}
+                  className="flex flex-col justify-center items-baseline bg-muted p-6 rounded-xl text-left shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <span className="text-xl mb-4">⭐⭐⭐⭐⭐</span>
+                  <em className="mb-4">{review.text}</em>
+
+                  <div className="border-t border-border pt-4 w-full">
+                    <strong>{review.name}</strong>
+                    <p className="text-sm text-muted-foreground">
+                      {review.position}
+                    </p>
+                  </div>
                 </div>
               ))}
             </div>
