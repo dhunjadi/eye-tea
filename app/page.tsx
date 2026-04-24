@@ -1,4 +1,4 @@
-import { Lightbulb, Code2, CheckCircle2, Rocket } from "lucide-react";
+import { Lightbulb, Code2, CheckCircle2, Rocket, Building } from "lucide-react";
 import Coffee from "./_components/Coffee";
 import Eye from "./_components/Eye";
 import WayOfWorkCard from "./_components/WayOfWorkCard";
@@ -30,6 +30,7 @@ export default function Home() {
         "We launch your product and provide ongoing support to ensure its success.",
     },
   ];
+
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
@@ -63,6 +64,32 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {wayOfWorkCards.map((item) => (
                 <WayOfWorkCard key={item.title} {...item} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-muted py-20 flex flex-col justify-center items-center text-primary px-8">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="mb-16 text-center flex flex-col items-center">
+              <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 ">
+                Trusted By Industry Leaders
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:flex gap-8">
+              {Array.from({ length: 6 }).map((_, i) => (
+                <div
+                  key={i}
+                  className="flex flex-col justify-center items-center bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <span className="text-4xl mb-2">
+                    <Building />
+                  </span>
+                  <span className="text-sm font-semibold text-foreground">
+                    Company {i + 1}
+                  </span>
+                </div>
               ))}
             </div>
           </div>
