@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import Logo from "../../public/logo.png";
 import Image from "next/image";
 import { TextAlignJustify, X } from "lucide-react";
+import { motion } from "framer-motion";
 
 const Navbar = () => {
   const pathname = usePathname();
@@ -44,7 +45,16 @@ const Navbar = () => {
                 >
                   {link.name}
                   {pathname === link.path && (
-                    <div className="absolute -bottom-5.25 left-0 right-0 h-0.5 bg-primary" />
+                    <motion.div
+                      layoutId="activeLink"
+                      initial={false}
+                      transition={{
+                        type: "spring",
+                        stiffness: 380,
+                        damping: 30,
+                      }}
+                      className="absolute -bottom-5.25 left-0 right-0 h-0.5 bg-primary"
+                    />
                   )}
                 </Link>
               ))}
