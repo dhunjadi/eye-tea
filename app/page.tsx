@@ -1,80 +1,20 @@
-import {
-  Lightbulb,
-  Code2,
-  CheckCircle2,
-  Rocket,
-  Building,
-  Mail,
-  Phone,
-  MapPin,
-} from "lucide-react";
+import { Building } from "lucide-react";
 import Coffee from "./_components/Coffee";
 import Eye from "./_components/Eye";
 import WayOfWorkCard from "./_components/WayOfWorkCard";
+import ContactForm from "./_components/ContactForm";
+import { wayOfWorkItems } from "./_data/wayOfWork";
+import { contactInfo } from "./_data/contactInfo";
+import { reviews } from "./_data/reviews";
 
 export default function Home() {
-  const wayOfWorkCards = [
-    {
-      icon: <Lightbulb className="w-8 h-8" />,
-      title: "Discovery",
-      description:
-        "We listen to your needs and analyze your business requirements to create a comprehensive project roadmap.",
-    },
-    {
-      icon: <Code2 className="w-8 h-8" />,
-      title: "Development",
-      description:
-        "Our expert team builds your solution using cutting-edge technologies and industry best practices.",
-    },
-    {
-      icon: <CheckCircle2 className="w-8 h-8" />,
-      title: "Testing",
-      description:
-        "Rigorous quality assurance ensures your product is bug-free and performs optimally.",
-    },
-    {
-      icon: <Rocket className="w-8 h-8" />,
-      title: "Deployment",
-      description:
-        "We launch your product and provide ongoing support to ensure its success.",
-    },
-  ];
-
-  const reviews = [
-    {
-      name: "Sarah Johnson",
-      position: "CTO, Company 1",
-      text: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua nunc.",
-    },
-    {
-      name: "Michael Chen",
-      position: "CEO, Company 2",
-      text: "Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    },
-    {
-      name: "Emily Rodriguez",
-      position: "Product Manager, Company 3",
-      text: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident!",
-    },
-  ];
-
-  const contactInfo = [
-    { icon: <Mail />, label: "E-mail", content: "info@eyetea.hr" },
-    { icon: <Phone />, label: "Phone", content: "+385 1 2345-678" },
-    {
-      icon: <MapPin />,
-      label: "Location",
-      content: "Trg bana Josipa Jelačića 123, 10000 Zagreb",
-    },
-  ];
-
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
         {/* Hero */}
         <section className="relative h-[50vh] bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
           <Eye />
-          <h1 className="text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
+          <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
             Vision Meets Innovation
           </h1>
           <Coffee />
@@ -99,7 +39,7 @@ export default function Home() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {wayOfWorkCards.map((item) => (
+              {wayOfWorkItems.map((item) => (
                 <WayOfWorkCard key={item.title} {...item} />
               ))}
             </div>
@@ -119,7 +59,7 @@ export default function Home() {
               {Array.from({ length: 6 }).map((_, i) => (
                 <div
                   key={i}
-                  className="flex flex-col justify-center items-center bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-md transition-shadow"
+                  className="flex flex-col justify-center items-center bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-md hover:scale-110 transform transition-transform duration-300 "
                 >
                   <span className="text-4xl mb-2">
                     <Building />
@@ -149,7 +89,7 @@ export default function Home() {
               {reviews.map((review, i) => (
                 <div
                   key={i}
-                  className="flex flex-col justify-center items-baseline bg-muted p-6 rounded-xl text-left shadow-sm hover:shadow-md transition-shadow"
+                  className="flex flex-col justify-center items-baseline bg-muted p-6 rounded-xl text-left shadow-sm hover:shadow-md transition-all duration-500 hover:-translate-y-2"
                 >
                   <span className="text-xl mb-4">⭐⭐⭐⭐⭐</span>
                   <em className="mb-4">{review.text}</em>
@@ -181,14 +121,20 @@ export default function Home() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {contactInfo.map((item) => (
-                <div key={item.label} className="flex items-start space-x-4">
-                  <div className="bg-white/20 p-3 rounded-lg">{item.icon}</div>
-                  <div className="flex flex-col">
-                    <strong>{item.label}</strong> <span>{item.content}</span>
+              <div className="space-y-6">
+                {contactInfo.map((item) => (
+                  <div key={item.label} className="flex items-start space-x-4">
+                    <div className="bg-white/20 p-3 rounded-lg">
+                      {item.icon}
+                    </div>
+                    <div className="flex flex-col">
+                      <strong>{item.label}</strong> <span>{item.content}</span>
+                    </div>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
+
+              <ContactForm />
             </div>
           </div>
         </section>
