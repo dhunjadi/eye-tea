@@ -1,5 +1,8 @@
 import { Coffee, Eye } from "lucide-react";
+import Image from "next/image";
 import React from "react";
+import { departments } from "./_data/departments";
+import PortraitPlaceholder from "../../public/portrait-placeholder.jpg";
 
 const About = () => {
   return (
@@ -17,7 +20,7 @@ const About = () => {
         </section>
 
         {/* Our Story */}
-        <section className="bg-white py-20 flex ">
+        <section className="bg-white py-20 flex">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-left">
               <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4">
@@ -71,6 +74,56 @@ const About = () => {
                   <li>Luctus primis orci habitant.</li>
                 </ul>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-muted py-20 flex-col items-center justify-center">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
+              Meet Our Team
+            </h2>
+
+            <p className="text-muted-foreground max-w-2xl text-center mx-auto mb-16">
+              Talented individuals working together to create extraordinary
+              results
+            </p>
+
+            <div className="space-y-16">
+              {departments.map((department, deptIndex) => (
+                <div key={deptIndex}>
+                  <h3 className="text-2xl font-bold mb-8 text-primary">
+                    {department.name}
+                  </h3>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    {department.employees.map((employee, empIndex) => (
+                      <div
+                        key={empIndex}
+                        className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group"
+                      >
+                        <div className="relative overflow-hidden aspect-square">
+                          <Image
+                            src={PortraitPlaceholder}
+                            alt={employee.name}
+                            fill
+                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        </div>
+                        <div className="p-6">
+                          <h4 className="font-bold text-lg mb-1">
+                            {employee.name}
+                          </h4>
+                          <p className="text-muted-foreground text-sm">
+                            {employee.position}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
