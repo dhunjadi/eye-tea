@@ -1,5 +1,6 @@
 import React from "react";
 import { services } from "./_data/services";
+import { process } from "./_data/process";
 
 const Services = () => {
   return (
@@ -46,6 +47,33 @@ const Services = () => {
                       <li key={feature}>{feature}</li>
                     ))}
                   </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Our Process */}
+        <section className="bg-muted py-20 flex">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
+              Our Process
+            </h2>
+
+            <p className="text-muted-foreground max-w-2xl text-center mx-auto mb-16">
+              A streamlined approach to delivering exceptional results
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {process.map((item, index) => (
+                <div key={index} className="relative">
+                  <div className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div className="text-5xl font-bold text-primary/20 mb-4">
+                      {item.step}
+                    </div>
+                    <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                    <p className="text-muted-foreground">{item.description}</p>
+                  </div>
                 </div>
               ))}
             </div>
