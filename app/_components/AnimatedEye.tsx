@@ -3,7 +3,7 @@
 import { Eye as LucideEye } from "lucide-react";
 import { motion } from "framer-motion";
 
-const Eye = () => {
+const AnimatedEye = () => {
   return (
     <motion.div
       animate={{ y: [0, -10, 0], rotate: [0, 5, 0] }}
@@ -15,4 +15,4 @@ const Eye = () => {
   );
 };
 
-export default Eye;
+export default AnimatedEye;

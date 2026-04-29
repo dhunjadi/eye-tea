@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Coffee as LucideCoffee } from "lucide-react";
 
-const Coffee = () => {
+const AnimatedCoffee = () => {
   return (
     <motion.div
       animate={{ y: [0, 10, 0], rotate: [0, -5, 0] }}
@@ -15,4 +15,4 @@ const Coffee = () => {
   );
 };
 
-export default Coffee;
+export default AnimatedCoffee;

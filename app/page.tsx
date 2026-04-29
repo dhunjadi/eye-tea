@@ -1,11 +1,11 @@
-import { Building } from "lucide-react";
-import Coffee from "./_components/Coffee";
-import Eye from "./_components/Eye";
+import AnimatedCoffee from "./_components/AnimatedCoffee";
+import AnimatedEye from "./_components/AnimatedEye";
 import WayOfWorkCard from "./_components/WayOfWorkCard";
 import ContactForm from "./_components/ContactForm";
 import { wayOfWorkItems } from "./_data/wayOfWork";
 import { contactInfo } from "./_data/contactInfo";
 import { reviews } from "./_data/reviews";
+import CompanyCard from "./_components/CompanyCard";
 
 export default function Home() {
   return (
@@ -13,11 +13,11 @@ export default function Home() {
       <main className="flex flex-1 w-full flex-col">
         {/* Hero */}
         <section className="relative h-[50vh] bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
-          <Eye />
+          <AnimatedEye />
           <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
             Vision Meets Innovation
           </h1>
-          <Coffee />
+          <AnimatedCoffee />
 
           <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl text-center mx-auto">
             We blend clarity and creativity to brew exceptional IT solutions for
@@ -57,15 +57,11 @@ export default function Home() {
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:flex gap-8">
               {Array.from({ length: 6 }).map((_, i) => (
-                <div
+                <CompanyCard
                   key={i}
-                  className="flex flex-col justify-center items-center bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-md hover:scale-110 transform transition-transform duration-300 "
-                >
-                  <span className="text-4xl mb-2">
-                    <Building />
-                  </span>
-                  <span className="text-sm font-semibold">Company {i + 1}</span>
-                </div>
+                  index={i}
+                  companyName={`Company ${i + 1}`}
+                />
               ))}
             </div>
           </div>
