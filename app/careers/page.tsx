@@ -3,7 +3,6 @@ import { perksAndBenefits } from "./_data/perksAndBenefits";
 import { openPositions } from "./_data/openPositions";
 import OpenPositionCard from "./_components/OpenPositionCard";
 import { hiringProcess } from "./_data/hiringProcess";
-import { Clock } from "lucide-react";
 import HiringProcessCard from "./_components/HiringProcessCard";
 
 const Careers = () => {
