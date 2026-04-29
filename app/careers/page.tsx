@@ -1,5 +1,7 @@
 import React from "react";
 import { perksAndBenefits } from "./_data/perksAndBenefits";
+import { openPositions } from "./_data/openPositions";
+import OpenPositionCard from "./_components/OpenPositionCard";
 
 const Careers = () => {
   return (
@@ -53,6 +55,25 @@ const Careers = () => {
                   <h3 className="text-xl font-bold mb-2">{perk.title}</h3>
                   <p className="text-muted-foreground">{perk.description}</p>
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Open Positoins */}
+        <section className="bg-white py-20 ">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
+              Open Positions
+            </h2>
+
+            <p className="text-muted-foreground max-w-2xl text-center mx-auto ">
+              Find your next opportunity and make an impact
+            </p>
+
+            <div className="space-y-6 mt-16 w-full">
+              {openPositions.map((position) => (
+                <OpenPositionCard key={position.title} {...position} />
               ))}
             </div>
           </div>
