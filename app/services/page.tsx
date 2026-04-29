@@ -79,6 +79,23 @@ const Services = () => {
             </div>
           </div>
         </section>
+
+        {/* Let's discuss */}
+        <section className="py-20 bg-linear-to-br from-primary to-secondary text-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">
+                Let&apos;s Discuss Your Project
+              </h2>
+              <p className="text-xl text-white/90 mb-8">
+                Our team is ready to help you achieve your business goals
+              </p>
+              <button className="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-shadow">
+                Schedule a Consultation
+              </button>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
