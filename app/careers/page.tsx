@@ -2,6 +2,9 @@ import React from "react";
 import { perksAndBenefits } from "./_data/perksAndBenefits";
 import { openPositions } from "./_data/openPositions";
 import OpenPositionCard from "./_components/OpenPositionCard";
+import { hiringProcess } from "./_data/hiringProcess";
+import { Clock } from "lucide-react";
+import HiringProcessCard from "./_components/HiringProcessCard";
 
 const Careers = () => {
   return (
@@ -74,6 +77,25 @@ const Careers = () => {
             <div className="space-y-6 mt-16 w-full">
               {openPositions.map((position) => (
                 <OpenPositionCard key={position.title} {...position} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Hiring process */}
+        <section className="bg-muted py-20 flex">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
+              Our Hiring Process
+            </h2>
+
+            <p className="text-muted-foreground max-w-2xl text-center mx-auto mb-16">
+              Transparent, efficient, and designed to help you succeed
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {hiringProcess.map((step) => (
+                <HiringProcessCard key={step.step} {...step} />
               ))}
             </div>
           </div>
