@@ -100,18 +100,19 @@ const Careers = () => {
           </div>
         </section>
 
-        {/* Let's discuss */}
+        {/* Send Resume */}
         <section className="py-20 bg-linear-to-br from-primary to-secondary text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Let&apos;s Discuss Your Project
+                Don&apos;t See Your Role?
               </h2>
               <p className="text-xl text-white/90 mb-8">
-                Our team is ready to help you achieve your business goals
+                We&apos;re always looking for talented individuals. Send us your
+                resume and let&apos;s talk!
               </p>
               <button className="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-shadow">
-                Schedule a Consultation
+                Send Your Resume
               </button>
             </div>
           </div>
