@@ -4,7 +4,7 @@ import { openPositions } from "./_data/openPositions";
 import OpenPositionCard from "./_components/OpenPositionCard";
 import { hiringProcess } from "./_data/hiringProcess";
 import HiringProcessCard from "./_components/HiringProcessCard";
-import PageHero from "../_components/PageHero";
+import PageHero from "../_components/ui/PageHero";
 
 const Careers = () => {
   return (

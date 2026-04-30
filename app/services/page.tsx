@@ -1,7 +1,7 @@
 import React from "react";
 import { services } from "./_data/services";
 import { process } from "./_data/process";
-import PageHero from "../_components/PageHero";
+import PageHero from "../_components/ui/PageHero";
 
 const Services = () => {
   return (

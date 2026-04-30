@@ -3,7 +3,7 @@
 import Link from "next/link";
 import React, { useState } from "react";
 import { usePathname } from "next/navigation";
-import Logo from "../../public/logo.png";
+import Logo from "../../../public/logo.png";
 import Image from "next/image";
 import { TextAlignJustify, X } from "lucide-react";
 import { motion } from "framer-motion";

@@ -3,7 +3,7 @@ import Image from "next/image";
 import React from "react";
 import { departments } from "./_data/departments";
 import PortraitPlaceholder from "../../public/portrait-placeholder.jpg";
-import PageHero from "../_components/PageHero";
+import PageHero from "../_components/ui/PageHero";
 
 const About = () => {
   return (

@@ -1,6 +1,6 @@
 import React from "react";
 import { projects } from "./_data/projects";
-import PageHero from "../_components/PageHero";
+import PageHero from "../_components/ui/PageHero";
 
 const OurWork = () => {
   const stats = [

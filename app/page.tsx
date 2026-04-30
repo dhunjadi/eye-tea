@@ -1,12 +1,12 @@
-import AnimatedCoffee from "./_components/AnimatedCoffee";
-import AnimatedEye from "./_components/AnimatedEye";
-import WayOfWorkCard from "./_components/WayOfWorkCard";
-import ContactForm from "./_components/ContactForm";
+import AnimatedCoffee from "./_home/components/AnimatedCoffee";
+import AnimatedEye from "./_home/components/AnimatedEye";
+import WayOfWorkCard from "./_home/components/WayOfWorkCard";
+import ContactForm from "./_home/components/ContactForm";
 import { wayOfWorkItems } from "./_data/wayOfWork";
 import { contactInfo } from "./_data/contactInfo";
 import { reviews } from "./_data/reviews";
-import CompanyCard from "./_components/CompanyCard";
-import PageHero from "./_components/PageHero";
+import CompanyCard from "./_home/components/CompanyCard";
+import PageHero from "./_components/ui/PageHero";
 
 export default function Home() {
   return (
