@@ -4,20 +4,16 @@ import { openPositions } from "./_data/openPositions";
 import OpenPositionCard from "./_components/OpenPositionCard";
 import { hiringProcess } from "./_data/hiringProcess";
 import HiringProcessCard from "./_components/HiringProcessCard";
+import PageHero from "../_components/PageHero";
 
 const Careers = () => {
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
-        <section className="relative bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
-          <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
-            Join Our Team
-          </h1>
-
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl text-center mx-auto px-4">
-            Be part of a team that&apos;s shaping the future of technology
-          </p>
-        </section>
+        <PageHero
+          title="Join Our Team"
+          subtitle="Be part of a team that's shaping the future of technology"
+        />
 
         {/* Why EyeTea */}
         <section className="bg-white py-20 flex">

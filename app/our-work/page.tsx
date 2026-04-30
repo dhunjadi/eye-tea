@@ -1,5 +1,6 @@
 import React from "react";
 import { projects } from "./_data/projects";
+import PageHero from "../_components/PageHero";
 
 const OurWork = () => {
   const stats = [
@@ -11,16 +12,10 @@ const OurWork = () => {
   return (
     <div className="flex flex-col flex-1 font-sans ">
       <main className="flex flex-1 w-full flex-col">
-        <section className="bg-linear-to-br from-primary via-secondary to-accent py-20 text-white">
-          <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Work</h1>
-
-            <p className="text-xl text-white/90 max-w-3xl mx-auto">
-              Showcasing innovative solutions that have transformed businesses
-              across industries
-            </p>
-          </div>
-        </section>
+        <PageHero
+          title="Our Work"
+          subtitle="Showcasing innovative solutions that have transformed businesses across industries"
+        />
 
         {/* Stats */}
         <section className="bg-white py-20">

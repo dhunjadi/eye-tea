@@ -1,20 +1,16 @@
 import React from "react";
 import { services } from "./_data/services";
 import { process } from "./_data/process";
+import PageHero from "../_components/PageHero";
 
 const Services = () => {
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
-        <section className="relative bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
-          <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
-            Our Services
-          </h1>
-
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl text-center mx-auto px-4">
-            Comprehensive IT solutions tailored to your business needs
-          </p>
-        </section>
+        <PageHero
+          title="Our Services"
+          subtitle="Comprehensive IT solutions tailored to your business needs"
+        />
 
         {/* What we offer */}
         <section className="bg-white py-20 flex">

@@ -3,21 +3,16 @@ import Image from "next/image";
 import React from "react";
 import { departments } from "./_data/departments";
 import PortraitPlaceholder from "../../public/portrait-placeholder.jpg";
+import PageHero from "../_components/PageHero";
 
 const About = () => {
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
-        <section className="relative bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
-          <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
-            About EyeTea
-          </h1>
-
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl text-center mx-auto px-4">
-            We are a passionate team of innovators, creators, and
-            problem-solvers dedicated to delivering exceptional IT solutions
-          </p>
-        </section>
+        <PageHero
+          title="About EyeTea"
+          subtitle="We are a passionate team of innovators, creators, and problem-solvers dedicated to delivering exceptional IT solutions"
+        />
 
         {/* Our Story */}
         <section className="bg-white py-20 flex">

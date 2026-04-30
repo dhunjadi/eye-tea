@@ -6,24 +6,20 @@ import { wayOfWorkItems } from "./_data/wayOfWork";
 import { contactInfo } from "./_data/contactInfo";
 import { reviews } from "./_data/reviews";
 import CompanyCard from "./_components/CompanyCard";
+import PageHero from "./_components/PageHero";
 
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
         {/* Hero */}
-        <section className="relative h-[50vh] bg-linear-to-br from-primary via-secondary to-accent py-20 md:py-32 overflow-hidden">
+        <PageHero
+          title="Vision Meets Innovation"
+          subtitle="We blend clarity and creativity to brew exceptional IT solutions for your business"
+        >
           <AnimatedEye />
-          <h1 className="text-white text-4xl md:text-6xl font-bold text-center mx-auto mb-8">
-            Vision Meets Innovation
-          </h1>
           <AnimatedCoffee />
-
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl text-center mx-auto">
-            We blend clarity and creativity to brew exceptional IT solutions for
-            your business
-          </p>
-        </section>
+        </PageHero>
 
         {/* Way of Work */}
         <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
