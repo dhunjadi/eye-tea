@@ -1,7 +1,9 @@
 import { Briefcase, Clock, MapPin } from "lucide-react";
+import Link from "next/link";
 import React from "react";
 
 type OpenPositionCardProps = {
+  id: string;
   title: string;
   description: string;
   department: string;
@@ -10,6 +12,7 @@ type OpenPositionCardProps = {
 };
 
 const OpenPositionCard = ({
+  id,
   title,
   description,
   department,
@@ -39,9 +42,12 @@ const OpenPositionCard = ({
             </div>
           </div>
         </div>
-        <button className="bg-linear-to-r from-primary to-secondary text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-shadow whitespace-nowrap">
+        <Link
+          href={`/careers/${id}`}
+          className="bg-linear-to-r from-primary to-secondary text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-shadow whitespace-nowrap"
+        >
           Apply Now
-        </button>
+        </Link>
       </div>
     </div>
   );

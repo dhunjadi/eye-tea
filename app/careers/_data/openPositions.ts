@@ -7,7 +7,30 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Vivamus tincidunt sapien ut libero fermentum, nec luctus urna facilisis integer posuere erat primis in faucibus.",
+    responsibilities: [
+      "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor",
+      "Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut",
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore",
+      "Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia",
+      "Mollit anim id est laborum curabitur pretium tincidunt lacus nulla gravida",
+      "Aenean ut eros et nisl sagittis vestibulum nullam nulla eros ultricies",
+    ],
+    requirements: [
+      "Phasellus viverra nulla ut metus varius laoreet quisque rutrum aenean",
+      "Etiam ultricies nisi vel augue curabitur ullamcorper ultricies nisi nam",
+      "Donec quam felis ultricies nec pellentesque eu pretium quis sem nulla",
+      "Integer tincidunt cras dapibus vivamus elementum semper nisi aenean vulputate",
+      "Aenean leo ligula porttitor eu consequat vitae eleifend ac enim aliquam",
+      "Maecenas tempus tellus eget condimentum rhoncus sem quam semper libero",
+    ],
+    niceToHave: [
+      "Nam quam nunc blandit vel luctus pulvinar hendrerit id lorem maecenas",
+      "Sed cursus turpis vitae tortor donec posuere vulputate arcu phasellus",
+      "Morbi vestibulum volutpat enim aliquam eu nunc nunc sed turpis sed",
+      "Vestibulum fringilla pede sit amet augue in turpis pellentesque posuere",
+    ],
   },
+
   {
     id: "2",
     title: "UI/UX Designer",
@@ -16,6 +39,28 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Curabitur pharetra odio vel augue dictum, a vulputate lectus bibendum nulla facilisi etiam dignissim diam quis.",
+    responsibilities: [
+      "Curabitur suscipit suscipit tellus phasellus consectetuer vestibulum elit quisque",
+      "Fusce ac felis sit amet ligula pharetra condimentum maecenas egestas arcu",
+      "Praesent ac massa at ligula laoreet iaculis nulla neque dolor sagittis",
+      "Suspendisse feugiat suspendisse enim turpis dictum sed iaculis a condimentum",
+      "Aliquam lorem ante dapibus in viverra quis feugiat a tellus phasellus",
+      "Quisque id mi ut mi ultricies tincidunt integer ante arcu accumsan",
+    ],
+    requirements: [
+      "Vestibulum purus quam scelerisque ut mollis sed nonummy id metus nullam",
+      "Praesent egestas neque eu enim in hac habitasse platea dictumst fusce",
+      "Nunc nonummy metus vestibulum volutpat pretium libero cras id dui aenean",
+      "Ut tincidunt tincidunt erat etiam feugiat lorem non metus vestibulum dapibus",
+      "Nullam quis ante etiam sit amet orci eget eros faucibus tincidunt",
+      "Duis leo sed fringilla mauris sit amet nibh donec sodales sagittis",
+    ],
+    niceToHave: [
+      "Integer ante arcu accumsan a consectetuer eget posuere ut mauris",
+      "Pellentesque habitant morbi tristique senectus et netus et malesuada",
+      "Vivamus elementum semper nisi aenean vulputate eleifend tellus aenean",
+      "Donec vitae sapien ut libero venenatis faucibus nullam quis ante",
+    ],
   },
   {
     id: "3",
@@ -25,6 +70,28 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Suspendisse potenti nullam fringilla justo sed turpis malesuada, nec viverra arcu cursus vitae congue mauris rhoncus.",
+    responsibilities: [
+      "Aliquam eu nunc nunc sed turpis sed mollis eros nec justo",
+      "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices",
+      "Nam at tortor in tellus interdum sagittis vivamus quis mi",
+      "Praesent metus tellus elementum eu semper a adipiscing nec purus",
+      "Sed lectus donec mollis hendrerit risus phasellus nec sem in",
+      "Cras ultricies mi eu turpis hendrerit fringilla vestibulum ante ipsum",
+    ],
+    requirements: [
+      "In consectetuer turpis ut velit pellentesque egestas neque eu enim",
+      "Vestibulum ullamcorper mauris at ligula fusce fermentum odio nec arcu",
+      "Sed consequat leo eget bibendum sodales augue velit cursus nunc",
+      "Quisque malesuada placerat nisl nam ipsum risus rutrum vitae vestibulum",
+      "Integer tincidunt cras dapibus vivamus elementum semper nisi aenean",
+      "Curabitur ligula sapien tincidunt non euismod vitae posuere imperdiet leo",
+    ],
+    niceToHave: [
+      "Mauris sollicitudin fermentum libero praesent nonummy mi in odio",
+      "Donec vitae orci sed dolor rutrum auctor fusce egestas elit",
+      "Aliquam lorem ante dapibus in viverra quis feugiat a tellus",
+      "Ut varius tincidunt libero phasellus dolor maecenas vestibulum mollis",
+    ],
   },
   {
     id: "4",
@@ -34,6 +101,28 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Pellentesque habitant morbi tristique senectus et netus, malesuada fames ac turpis egestas sed tempus urna et.",
+    responsibilities: [
+      "Sed cursus turpis vitae tortor donec posuere vulputate arcu",
+      "Phasellus accumsan cursus velit vestibulum ante ipsum primis",
+      "Fusce ac felis sit amet ligula pharetra condimentum",
+      "Integer tincidunt cras dapibus vivamus elementum semper",
+      "Vestibulum fringilla pede sit amet augue in turpis",
+      "Nam pretium turpis et arcu duis arcu tortor",
+    ],
+    requirements: [
+      "Aenean ut eros et nisl sagittis vestibulum nullam nulla",
+      "Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus",
+      "Donec sodales sagittis magna sed consequat leo eget bibendum",
+      "Nullam dictum felis eu pede mollis pretium integer tincidunt",
+      "Vivamus quis mi phasellus a est phasellus magna",
+      "Etiam imperdiet imperdiet orci nunc nec neque phasellus",
+    ],
+    niceToHave: [
+      "Phasellus leo dolor tempus non auctor et hendrerit quis",
+      "Curabitur suscipit suscipit tellus phasellus consectetuer",
+      "Quisque rutrum aenean imperdiet etiam ultricies nisi vel",
+      "Sed aliquam ultrices mauris integer ante arcu",
+    ],
   },
   {
     id: "5",
@@ -43,6 +132,28 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Aenean consequat ligula nec velit varius, ut cursus sapien dignissim etiam euismod nisi porta lorem mollis aliquam.",
+    responsibilities: [
+      "Maecenas nec odio et ante tincidunt tempus donec vitae",
+      "Sapien ut libero venenatis faucibus nullam quis ante",
+      "Etiam sit amet orci eget eros faucibus tincidunt",
+      "Duis leo sed fringilla mauris sit amet nibh",
+      "Donec sodales sagittis magna sed consequat leo eget",
+      "Bibendum sodales augue velit cursus nunc quis gravida",
+    ],
+    requirements: [
+      "Praesent venenatis metus at tortor pulvinar varius nullam",
+      "Quisque rutrum aenean imperdiet etiam ultricies nisi vel",
+      "Curabitur ullamcorper ultricies nisi nam eget dui etiam",
+      "Rhoncus maecenas tempus tellus eget condimentum rhoncus",
+      "Sem quam semper libero sit amet adipiscing sem neque",
+      "Sed ipsum nam quam nunc blandit vel luctus",
+    ],
+    niceToHave: [
+      "Phasellus viverra nulla ut metus varius laoreet",
+      "Quisque rutrum aenean imperdiet etiam ultricies",
+      "Integer tincidunt cras dapibus vivamus elementum",
+      "Aenean vulputate eleifend tellus aenean leo",
+    ],
   },
   {
     id: "6",
@@ -52,5 +163,27 @@ export const openPositions = [
     type: "Full-time",
     description:
       "Donec accumsan risus sit amet nibh facilisis, eget lacinia lorem pretium sed vulputate mi sit amet mauris.",
+    responsibilities: [
+      "Donec pede justo fringilla vel aliquet nec vulputate eget",
+      "Arcu in enim justo rhoncus ut imperdiet a venenatis",
+      "Vitae justo nullam dictum felis eu pede mollis pretium",
+      "Integer tincidunt cras dapibus vivamus elementum semper nisi",
+      "Aenean vulputate eleifend tellus aenean leo ligula porttitor",
+      "Eu consequat vitae eleifend ac enim aliquam lorem",
+    ],
+    requirements: [
+      "In enim justo rhoncus ut imperdiet a venenatis vitae",
+      "Justo nullam dictum felis eu pede mollis pretium integer",
+      "Tincidunt cras dapibus vivamus elementum semper nisi aenean",
+      "Vulputate eleifend tellus aenean leo ligula porttitor eu",
+      "Consequat vitae eleifend ac enim aliquam lorem ante",
+      "Dapibus in viverra quis feugiat a tellus phasellus",
+    ],
+    niceToHave: [
+      "Nulla consequat massa quis enim donec pede justo",
+      "Fringilla vel aliquet nec vulputate eget arcu",
+      "In enim justo rhoncus ut imperdiet a",
+      "Venenatis vitae justo nullam dictum felis",
+    ],
   },
 ];
