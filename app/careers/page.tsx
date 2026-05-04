@@ -71,7 +71,7 @@ const Careers = () => {
 
             <div className="space-y-6 mt-16 w-full">
               {openPositions.map((position) => (
-                <OpenPositionCard key={position.title} {...position} />
+                <OpenPositionCard key={position.id} {...position} />
               ))}
             </div>
           </div>

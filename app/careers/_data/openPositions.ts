@@ -1,5 +1,6 @@
 export const openPositions = [
   {
+    id: "1",
     title: "Frontend Developer",
     department: "Engineering",
     location: "Zagreb, Croatia / Remote",
@@ -8,6 +9,7 @@ export const openPositions = [
       "Vivamus tincidunt sapien ut libero fermentum, nec luctus urna facilisis integer posuere erat primis in faucibus.",
   },
   {
+    id: "2",
     title: "UI/UX Designer",
     department: "Design",
     location: "Split, Croatia / Hybrid",
@@ -16,6 +18,7 @@ export const openPositions = [
       "Curabitur pharetra odio vel augue dictum, a vulputate lectus bibendum nulla facilisi etiam dignissim diam quis.",
   },
   {
+    id: "3",
     title: "DevOps Engineer",
     department: "Infrastructure",
     location: "Remote",
@@ -24,6 +27,7 @@ export const openPositions = [
       "Suspendisse potenti nullam fringilla justo sed turpis malesuada, nec viverra arcu cursus vitae congue mauris rhoncus.",
   },
   {
+    id: "4",
     title: "Product Manager",
     department: "Product",
     location: "Karlovac, Croatia",
@@ -32,6 +36,7 @@ export const openPositions = [
       "Pellentesque habitant morbi tristique senectus et netus, malesuada fames ac turpis egestas sed tempus urna et.",
   },
   {
+    id: "5",
     title: "Junior Software Engineer",
     department: "Engineering",
     location: "Split, Croatia / Remote",
@@ -40,6 +45,7 @@ export const openPositions = [
       "Aenean consequat ligula nec velit varius, ut cursus sapien dignissim etiam euismod nisi porta lorem mollis aliquam.",
   },
   {
+    id: "6",
     title: "Data Scientist",
     department: "Analytics",
     location: "Remote",
