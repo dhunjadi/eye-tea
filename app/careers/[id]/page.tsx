@@ -9,7 +9,6 @@ const JobDetails = async ({ params }: { params: Promise<{ id: string }> }) => {
 
   return (
     <div className="w-full">
-      {/* Header */}
       <section className="bg-linear-to-br from-primary via-[#2d6049] to-accent py-12 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link

@@ -14,7 +14,6 @@ const About = () => {
           subtitle="We are a passionate team of innovators, creators, and problem-solvers dedicated to delivering exceptional IT solutions"
         />
 
-        {/* Our Story */}
         <section className="bg-white py-20 flex">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-left">
@@ -73,7 +72,6 @@ const About = () => {
           </div>
         </section>
 
-        {/* Team */}
         <section className="bg-muted py-20 flex-col items-center justify-center">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">

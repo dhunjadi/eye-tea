@@ -15,7 +15,6 @@ const Careers = () => {
           subtitle="Be part of a team that's shaping the future of technology"
         />
 
-        {/* Why EyeTea */}
         <section className="bg-white py-20 flex">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -30,7 +29,6 @@ const Careers = () => {
           </div>
         </section>
 
-        {/* Perks */}
         <section className="bg-muted py-20 flex">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -58,7 +56,6 @@ const Careers = () => {
           </div>
         </section>
 
-        {/* Open Positoins */}
         <section className="bg-white py-20 ">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -77,7 +74,6 @@ const Careers = () => {
           </div>
         </section>
 
-        {/* Hiring process */}
         <section className="bg-muted py-20 flex">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -96,7 +92,6 @@ const Careers = () => {
           </div>
         </section>
 
-        {/* Send Resume */}
         <section className="py-20 bg-linear-to-br from-primary to-secondary text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div>

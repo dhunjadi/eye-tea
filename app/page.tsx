@@ -12,7 +12,6 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 font-sans">
       <main className="flex flex-1 w-full flex-col">
-        {/* Hero */}
         <PageHero
           title="Vision Meets Innovation"
           subtitle="We blend clarity and creativity to brew exceptional IT solutions for your business"
@@ -21,7 +20,6 @@ export default function Home() {
           <AnimatedCoffee />
         </PageHero>
 
-        {/* Way of Work */}
         <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">
@@ -42,7 +40,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* References */}
         <section className="bg-muted py-20 flex flex-col justify-center items-center text-primary px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">
@@ -63,7 +60,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Reviews */}
         <section className="bg-white py-20 flex flex-col justify-center items-center text-primary px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">
@@ -98,7 +94,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Contact */}
         <section className="bg-linear-to-br from-primary  to-secondary py-20 flex flex-col justify-center items-center text-white px-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16 text-center flex flex-col items-center">

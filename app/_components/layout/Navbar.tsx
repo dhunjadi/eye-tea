@@ -31,7 +31,7 @@ const Navbar = () => {
               <span className="text-xl font-bold text-accent">Tea</span>
             </Link>
 
-            {/* Desktop Navigation */}
+            {/* Desktop */}
             <div className="hidden md:flex items-center space-x-8">
               {navLinks.map((link) => (
                 <Link
@@ -60,7 +60,7 @@ const Navbar = () => {
               ))}
             </div>
 
-            {/* Burger button */}
+            {/* Burger */}
             <div className="flex md:hidden items-center">
               <button
                 onClick={() => setIsOpen(!isOpen)}
@@ -84,13 +84,12 @@ const Navbar = () => {
         }`}
       />
 
-      {/* Mobile Menu */}
+      {/* Mobile */}
       <div
         className={`fixed top-16 right-0 h-[calc(100vh-4rem)] w-50 bg-white shadow-xl z-50 md:hidden
           flex flex-col transition-transform duration-500 ease-in-out
           ${isOpen ? "translate-x-0" : "translate-x-full"}`}
       >
-        {/* Nav links */}
         <div className="flex-1 px-4 py-4 space-y-1 overflow-y-auto">
           {navLinks.map((link) => (
             <Link

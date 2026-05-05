@@ -12,7 +12,6 @@ const Services = () => {
           subtitle="Comprehensive IT solutions tailored to your business needs"
         />
 
-        {/* What we offer */}
         <section className="bg-white py-20 flex">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -49,7 +48,6 @@ const Services = () => {
           </div>
         </section>
 
-        {/* Our Process */}
         <section className="bg-muted py-20 flex">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl text-primary md:text-4xl font-bold mb-4 text-center">
@@ -76,7 +74,6 @@ const Services = () => {
           </div>
         </section>
 
-        {/* Let's discuss */}
         <section className="py-20 bg-linear-to-br from-primary to-secondary text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div>

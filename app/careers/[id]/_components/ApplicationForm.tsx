@@ -2,22 +2,37 @@
 
 import { Upload } from "lucide-react";
 import React, { useState } from "react";
+import { useForm } from "react-hook-form";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { formValidationSchema, ValidationSchema } from "../validations";
 
 const ApplicationForm = () => {
   const [fileName, setFileName] = useState("");
 
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm({
+    resolver: yupResolver(formValidationSchema),
+    mode: "onTouched",
+  });
+  const onSubmit = (data: ValidationSchema) => console.log(data);
+
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
-    if (file) {
-      setFileName(file.name);
-    }
+    setFileName(file?.name ?? "");
   };
 
   return (
     <div className="lg:col-span-1">
       <div className="sticky top-24 bg-white rounded-xl shadow-lg p-6 border border-gray-300">
         <h2 className="text-2xl font-bold mb-6">Apply Now</h2>
-        <form className="space-y-4">
+        <form
+          className="space-y-4"
+          onSubmit={handleSubmit(onSubmit)}
+          noValidate
+        >
           <div>
             <label className="block mb-2 text-sm">Full Name *</label>
             <input
@@ -25,6 +40,7 @@ const ApplicationForm = () => {
               required
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
               placeholder="John Doe"
+              {...register("fullName")}
             />
           </div>
 
@@ -35,6 +51,7 @@ const ApplicationForm = () => {
               required
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
               placeholder="john@example.com"
+              {...register("email")}
             />
           </div>
 
@@ -44,7 +61,13 @@ const ApplicationForm = () => {
               type="tel"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
               placeholder="+385 (1) 123-4567"
+              {...register("phone")}
             />
+            {errors.phone?.message && (
+              <p className="mt-1 text-sm text-red-600">
+                {errors.phone.message}
+              </p>
+            )}
           </div>
 
           <div>
@@ -53,6 +76,7 @@ const ApplicationForm = () => {
               type="url"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
               placeholder="https://linkedin.com/in/johndoe"
+              {...register("linkedIn")}
             />
           </div>
 
@@ -62,6 +86,7 @@ const ApplicationForm = () => {
               type="url"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
               placeholder="https://johndoe.com"
+              {...register("website")}
             />
           </div>
 
@@ -71,10 +96,10 @@ const ApplicationForm = () => {
               <input
                 type="file"
                 required
-                onChange={handleFileChange}
-                accept=".pdf,.doc,.docx"
+                accept=".pdf,application/pdf"
                 className="hidden"
                 id="resume-upload"
+                {...register("resume", { onChange: handleFileChange })}
               />
               <label
                 htmlFor="resume-upload"
@@ -82,10 +107,15 @@ const ApplicationForm = () => {
               >
                 <Upload className="w-5 h-5 mr-2 text-muted-foreground" />
                 <span className="text-sm text-muted-foreground">
-                  {fileName || "Upload Resume (PDF, DOC)"}
+                  {fileName || "Upload Resume (.pdf)"}
                 </span>
               </label>
             </div>
+            {errors.resume?.message && (
+              <p className="mt-1 text-sm text-red-600">
+                {errors.resume.message}
+              </p>
+            )}
           </div>
 
           <div>
@@ -94,14 +124,18 @@ const ApplicationForm = () => {
               rows={4}
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary resize-none"
               placeholder="Tell us why you're a great fit for this role..."
-            ></textarea>
+              {...register("coverLetter")}
+            />
           </div>
 
           <div>
             <label className="block mb-2 text-sm">
               How did you hear about us?
             </label>
-            <select className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+            <select
+              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+              {...register("howDidYouHearAboutUs")}
+            >
               <option value="">Select an option</option>
               <option value="linkedin">LinkedIn</option>
               <option value="indeed">Indeed</option>
