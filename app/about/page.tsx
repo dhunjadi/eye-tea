@@ -1,9 +1,8 @@
 import { Coffee, Eye } from "lucide-react";
-import Image from "next/image";
 import React from "react";
 import { departments } from "./_data/departments";
-import PortraitPlaceholder from "../../public/portrait-placeholder.jpg";
 import PageHero from "../_components/ui/PageHero";
+import EmployeeCard from "./_components/EmployeeCard";
 
 const About = () => {
   return (
@@ -91,29 +90,8 @@ const About = () => {
                   </h3>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                    {department.employees.map((employee, empIndex) => (
-                      <div
-                        key={empIndex}
-                        className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group"
-                      >
-                        <div className="relative overflow-hidden aspect-square">
-                          <Image
-                            src={PortraitPlaceholder}
-                            alt={employee.name}
-                            fill
-                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                          />
-                          <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                        </div>
-                        <div className="p-6">
-                          <h4 className="font-bold text-lg mb-1">
-                            {employee.name}
-                          </h4>
-                          <p className="text-muted-foreground text-sm">
-                            {employee.position}
-                          </p>
-                        </div>
-                      </div>
+                    {department.employees.map((employee, i) => (
+                      <EmployeeCard key={i} {...employee} />
                     ))}
                   </div>
                 </div>
