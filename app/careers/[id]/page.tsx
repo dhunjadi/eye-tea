@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { openPositions } from "../_data/openPositions";
 import { ArrowLeft, Briefcase, Clock, MapPin } from "lucide-react";
+import ApplicationForm from "./_components/ApplicationForm";
 
 const JobDetails = async ({ params }: { params: Promise<{ id: string }> }) => {
   const jobId = (await params).id;
@@ -42,7 +43,6 @@ const JobDetails = async ({ params }: { params: Promise<{ id: string }> }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {/* Position Details */}
           <div className="lg:col-span-2 space-y-8">
             <section>
               <h2 className="text-2xl font-bold mb-4">About the Role</h2>
@@ -86,8 +86,7 @@ const JobDetails = async ({ params }: { params: Promise<{ id: string }> }) => {
             </section>
           </div>
 
-          {/*  Form */}
-          <div className="lg:col-span-1"></div>
+          <ApplicationForm />
         </div>
       </div>
     </div>
